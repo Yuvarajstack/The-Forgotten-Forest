@@ -1,0 +1,15 @@
+THE FORGOTTEN FOREST  |  10 LEVELS OF FEAR
+
+Extract the ZIP, then double-click Play.html to launch in Chrome or Edge.
+The game is bundled into this one file. No server or installation is needed.
+Choose New Game and follow the amber marker. Press M to see a walking route.
+For smoother play enable graphics acceleration in your browser.
+
+The offline game keeps separate progress from the online version. Keep this
+file in the same location and use the same browser profile to resume.
+Local saves and speech depend on browser permissions and installed voices.
+
+The dist folder contains the original web version and editable source.
+Use README.md for controls and developer instructions.
+
+Play online at https://forgotten-forest-ten-levels-of-fear-7a32.basicpeacock4.chatgpt.site/

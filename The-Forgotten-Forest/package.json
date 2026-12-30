@@ -1,0 +1,1 @@
+{"name":"forgotten-forest","private":true,"type":"module","scripts":{"test":"node systems.mjs && node test.mjs","render-test":"node render-test.mjs","kernel":"asc accelerator.ts -O3 --noAssert --runtime stub --initialMemory 320 -o dist/tri.wasm"},"devDependencies":{"@napi-rs/canvas":"1.2.1","assemblyscript":"0.28.21"}}
